@@ -170,4 +170,5 @@ http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",CBC TV Azərbaycan
 http://flussonic.izone.az:80/cbc/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",Azad Azərbaycan
-http://flussonic.izone.az:80/azadazerbaycan/index.m3u8
+http://flussonic.izone.az:80/azadazerbaycan/index.m3u
+http://flussonic.izone.az:80/xezertv/index.m3u8
